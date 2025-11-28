@@ -1,0 +1,79 @@
+/* User Avatar Styling */
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #E5E7EB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4B5563;
+    font-weight: bold;
+    font-size: 16px;
+    overflow: hidden;
+    position: relative;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-sm {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+}
+
+.avatar-lg {
+    width: 64px;
+    height: 64px;
+    font-size: 24px;
+}
+
+.avatar-xl {
+    width: 96px;
+    height: 96px;
+    font-size: 32px;
+}
+
+/* Avatar colors based on user role */
+.avatar-admin {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.avatar-teacher {
+    background-color: #D1FAE5;
+    color: #065F46;
+}
+
+.avatar-student {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.avatar-parent {
+    background-color: #E0E7FF;
+    color: #4338CA;
+}
+
+.avatar-accountant {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+.avatar-librarian {
+    background-color: #F3E8FF;
+    color: #6B21A8;
+} 

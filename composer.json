@@ -1,0 +1,14 @@
+{
+    "name": "sms/school-management-system",
+    "description": "School Management System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "tecnickcom/tcpdf": "^6.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+} 
